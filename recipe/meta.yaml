@@ -1,5 +1,5 @@
 {% set name = "downsample" %}
-{% set version = "0.1.0" %}
+{% set version = "0.2.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/downsample-{{ version }}.tar.gz
-  sha256: 6ab577d57614d1cf100e904462a87407019b33da581ce0802b7898d2d7247872
+  sha256: 89071ae91590b30b2a16876149641a70f683b8e55585a01e731e2725c924f42e
 
 build:
   skip: true  # [py<310]
